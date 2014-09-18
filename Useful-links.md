@@ -1,0 +1,17 @@
+####Tesseract vs OpenCV for OCR
+http://stackoverflow.com/questions/11489824/how-do-i-choose-between-tesseract-and-opencv
+#####Gist: 
+Choose Tesseract as it is developed and maintained by Google specifically for OCR. Is a dedicated OCR engine. OpenCV allows for only basic OCR manipulations/use cases. 
+
+####OpenCL vs CUDA
+http://wiki.tiker.net/CudaVsOpenCL
+http://streamcomputing.eu/blog/2011-06-22/opencl-vs-cuda-misconceptions/
+#####Gist: 
+Both are equally good with CUDA having better support in templates and libraries. 
+
+####Getting started with GPU computing
+http://www.thebigblob.com/getting-started-with-opencl-and-gpu-computing/
+
+http://stackoverflow.com/questions/10303390/confusion-on-cuda-opencl-and-c-amp
+http://msdn.microsoft.com/en-us/library/hh265137.aspx
+
