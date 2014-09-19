@@ -24,3 +24,8 @@ http://support.apple.com/kb/HT5942
 
 ####OpenCL vs OpenGL
 http://stackoverflow.com/questions/7907510/opengl-vs-opencl-which-to-choose-and-why
+
+####E-Book editors for extraction of certain chapters from books
+http://ebooks.stackexchange.com/questions/1069/how-can-i-extract-some-chapters-or-sections-from-an-ebook-into-a-new-one
+https://github.com/user-none/Sigil
+http://www.mobileread.com/forums/showthread.php?t=178799
