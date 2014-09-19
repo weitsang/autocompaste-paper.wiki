@@ -29,3 +29,6 @@ http://stackoverflow.com/questions/7907510/opengl-vs-opencl-which-to-choose-and-
 http://ebooks.stackexchange.com/questions/1069/how-can-i-extract-some-chapters-or-sections-from-an-ebook-into-a-new-one
 https://github.com/user-none/Sigil
 http://www.mobileread.com/forums/showthread.php?t=178799
+
+####Avoid speed/accuracy tradeoff OCR using 6 algorithms
+http://www.csc.villanova.edu/~mdamian/Past/csc3990fa08/csrs2008/07-csrs2008-AJPalkovic.pdf
