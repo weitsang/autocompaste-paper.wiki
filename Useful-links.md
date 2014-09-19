@@ -16,5 +16,11 @@ http://www.thebigblob.com/getting-started-with-opencl-and-gpu-computing/
 http://stackoverflow.com/questions/10303390/confusion-on-cuda-opencl-and-c-amp
 http://msdn.microsoft.com/en-us/library/hh265137.aspx
 
+####Using CUDA for Intel HD Graphics 5000 - MacBook Air
+http://stackoverflow.com/questions/8193242/can-i-run-cuda-on-intel
 
+####OpenCL OpenGL support for MacBook Air
+http://support.apple.com/kb/HT5942
 
+####OpenCL vs OpenGL
+http://stackoverflow.com/questions/7907510/opengl-vs-opencl-which-to-choose-and-why
