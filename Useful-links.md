@@ -12,6 +12,9 @@ Both are equally good with CUDA having better support in templates and libraries
 ####Getting started with GPU computing
 http://www.thebigblob.com/getting-started-with-opencl-and-gpu-computing/
 
+####Confusion on CUDA, OpenCL, C++ AMP
 http://stackoverflow.com/questions/10303390/confusion-on-cuda-opencl-and-c-amp
 http://msdn.microsoft.com/en-us/library/hh265137.aspx
+
+
 
