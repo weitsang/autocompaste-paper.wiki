@@ -32,3 +32,6 @@ http://www.mobileread.com/forums/showthread.php?t=178799
 
 ####Avoid speed/accuracy tradeoff OCR using 6 algorithms
 http://www.csc.villanova.edu/~mdamian/Past/csc3990fa08/csrs2008/07-csrs2008-AJPalkovic.pdf
+
+####OpenCL Tutorial
+http://developer.amd.com/tools-and-sdks/opencl-zone/opencl-resources/introductory-tutorial-to-opencl/
