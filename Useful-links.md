@@ -38,3 +38,9 @@ http://developer.amd.com/tools-and-sdks/opencl-zone/opencl-resources/introductor
 
 ####POSIX Tutorial
 https://computing.llnl.gov/tutorials/pthreads/#Thread
+
+####OpenCV with Xcode
+https://gist.github.com/balazspete/6982565
+
+####OpenCV with Eclipse CDT
+http://docs.opencv.org/doc/tutorials/introduction/linux_eclipse/linux_eclipse.html
