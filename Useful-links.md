@@ -44,3 +44,8 @@ https://gist.github.com/balazspete/6982565
 
 ####OpenCV with Eclipse CDT
 http://docs.opencv.org/doc/tutorials/introduction/linux_eclipse/linux_eclipse.html
+
+####Using CPU to increase efficiency of Image Processing
+http://thesai.org/Downloads/Volume4No12/Paper_7-High_Performance_Color_Image_Processing_in_Multicore_CPU_using_MFC_Multithreading.pdf
+#####Gist
+The entire image data is partitioned into equal blocks and copy of the algorithm is applied on each block using separate worker thread.
