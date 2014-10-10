@@ -35,3 +35,6 @@ http://www.csc.villanova.edu/~mdamian/Past/csc3990fa08/csrs2008/07-csrs2008-AJPa
 
 ####OpenCL Tutorial
 http://developer.amd.com/tools-and-sdks/opencl-zone/opencl-resources/introductory-tutorial-to-opencl/
+
+####POSIX Tutorial
+https://computing.llnl.gov/tutorials/pthreads/#Thread
