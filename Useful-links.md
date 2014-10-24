@@ -55,3 +55,10 @@ http://stackoverflow.com/questions/22261124/what-is-cocoapods
 
 ####OpenCL in Xcode
 https://developer.apple.com/library/mac/documentation/Performance/Conceptual/OpenCL_MacProgGuide/XCodeHelloWorld/XCodeHelloWorld.html#//apple_ref/doc/uid/TP40008312-CH10-SW2
+
+####OpenCL on OS X Basics
+https://developer.apple.com/library/mac/documentation/Performance/Conceptual/OpenCL_MacProgGuide/TheOpenGLWorkflow/TheOpenGLWorkflow.html#//apple_ref/doc/uid/TP40008312-CH5-SW1
+
+####Identifying parallelizable routines
+https://developer.apple.com/library/mac/documentation/Performance/Conceptual/OpenCL_MacProgGuide/IdentifyingParallelizableRoutines/IdentifyingParallelizableRoutines.html#//apple_ref/doc/uid/TP40008312-CH9-SW1
+
