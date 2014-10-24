@@ -52,3 +52,6 @@ The entire image data is partitioned into equal blocks and copy of the algorithm
 
 ####What is cocoapods
 http://stackoverflow.com/questions/22261124/what-is-cocoapods
+
+####OpenCL in Xcode
+https://developer.apple.com/library/mac/documentation/Performance/Conceptual/OpenCL_MacProgGuide/XCodeHelloWorld/XCodeHelloWorld.html#//apple_ref/doc/uid/TP40008312-CH10-SW2
