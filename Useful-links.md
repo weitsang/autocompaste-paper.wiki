@@ -64,3 +64,6 @@ https://developer.apple.com/library/mac/documentation/Performance/Conceptual/Ope
 
 ####Identifying text in images for content based search
 http://infoscience.epfl.ch/record/33338/files/EPFL_TH2863.pdf
+
+####This article suggests that using multiple CPU cores for OCR will increase execution speed
+http://www.aiim.org/community/blogs/expert/what-it-should-know-when-preparing-for-ocr
