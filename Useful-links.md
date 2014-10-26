@@ -61,3 +61,6 @@ https://developer.apple.com/library/mac/documentation/Performance/Conceptual/Ope
 
 ####Identifying parallelizable routines
 https://developer.apple.com/library/mac/documentation/Performance/Conceptual/OpenCL_MacProgGuide/IdentifyingParallelizableRoutines/IdentifyingParallelizableRoutines.html#//apple_ref/doc/uid/TP40008312-CH9-SW1
+
+####Identifying text in images for content based search
+http://infoscience.epfl.ch/record/33338/files/EPFL_TH2863.pdf
