@@ -70,3 +70,6 @@ http://www.aiim.org/community/blogs/expert/what-it-should-know-when-preparing-fo
 
 ####Enable OpenCV and Tesseract to work together in an Xcode project
 http://stackoverflow.com/questions/16323316/tesseract-ocr-3-02-with-libc
+
+####AutoComPaste Paper
+http://www.shengdongzhao.com/publication/autocompaste-auto-completing-text-as-an-alternative-to-copy-paste/
