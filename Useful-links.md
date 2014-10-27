@@ -50,7 +50,7 @@ http://thesai.org/Downloads/Volume4No12/Paper_7-High_Performance_Color_Image_Pro
 #####Gist
 The entire image data is partitioned into equal blocks and copy of the algorithm is applied on each block using separate worker thread.
 
-####What is cocoapods
+####Cocoapods
 http://stackoverflow.com/questions/22261124/what-is-cocoapods
 
 ####OpenCL in Xcode
@@ -67,3 +67,6 @@ http://infoscience.epfl.ch/record/33338/files/EPFL_TH2863.pdf
 
 ####This article suggests that using multiple CPU cores for OCR will increase execution speed
 http://www.aiim.org/community/blogs/expert/what-it-should-know-when-preparing-for-ocr
+
+####Enable OpenCV and Tesseract to work together in an Xcode project
+http://stackoverflow.com/questions/16323316/tesseract-ocr-3-02-with-libc
