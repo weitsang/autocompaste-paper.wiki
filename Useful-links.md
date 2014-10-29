@@ -73,3 +73,6 @@ http://stackoverflow.com/questions/16323316/tesseract-ocr-3-02-with-libc
 
 ####AutoComPaste Paper
 http://www.shengdongzhao.com/publication/autocompaste-auto-completing-text-as-an-alternative-to-copy-paste/
+
+###OCR with GPU
+http://www.cs.uky.edu/~raphael/grad/keepingCurrent/reed-ocr.pdf
