@@ -76,3 +76,7 @@ http://www.shengdongzhao.com/publication/autocompaste-auto-completing-text-as-an
 
 ####OCR with GPU
 http://www.cs.uky.edu/~raphael/grad/keepingCurrent/reed-ocr.pdf
+
+####Literature review papers on OCR
+http://www.ijarcsse.com/docs/papers/Volume_4/5_May2014/V4I5-0677.pdf
+http://www.cisjournal.org/journalofcomputing/archive/vol4no6/vol4no6_2.pdf
