@@ -80,7 +80,11 @@ http://www.cs.uky.edu/~raphael/grad/keepingCurrent/reed-ocr.pdf
 ####Literature review papers on OCR
 http://www.ijarcsse.com/docs/papers/Volume_4/5_May2014/V4I5-0677.pdf
 http://www.cisjournal.org/journalofcomputing/archive/vol4no6/vol4no6_2.pdf
+http://www.freepatentsonline.com/8755604.pdf - Improve speed and accuracy using shape similarity methods
+http://www.academia.edu/3732087/A_survey_of_modern_optical_character_recognition_techniques - Survey on modern OCR techniques
+#####Accuracy
 http://www.gpo.gov/pdfs/fdsys-info/documents/WhitePaper-OptimizingOCRAccuracy.pdf
+http://ciir-publications.cs.umass.edu/getpdf.php?id=1104
 
 ####Compiling gcc libraries
 http://www.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html
