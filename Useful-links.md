@@ -91,3 +91,6 @@ http://ciir-publications.cs.umass.edu/getpdf.php?id=1104
 
 ####Compiling gcc libraries
 http://www.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html
+
+####Introduction to Parallel Computing
+https://computing.llnl.gov/tutorials/parallel_comp/#Abstract
