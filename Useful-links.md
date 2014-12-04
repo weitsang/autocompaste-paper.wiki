@@ -94,3 +94,6 @@ http://www.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html
 
 ####Introduction to Parallel Computing
 https://computing.llnl.gov/tutorials/parallel_comp/#Abstract
+
+####Article on detecting blocks of text 
+http://answers.opencv.org/question/27411/use-opencv-to-detect-text-blocks-send-to-tesseract/
