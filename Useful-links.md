@@ -97,3 +97,4 @@ https://computing.llnl.gov/tutorials/parallel_comp/#Abstract
 
 ####Article on detecting blocks of text 
 http://answers.opencv.org/question/27411/use-opencv-to-detect-text-blocks-send-to-tesseract/
+http://stackoverflow.com/questions/21442986/use-opencv-to-detect-text-blocks-to-send-to-tesseract-ios
