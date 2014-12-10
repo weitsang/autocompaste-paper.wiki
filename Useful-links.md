@@ -98,3 +98,6 @@ https://computing.llnl.gov/tutorials/parallel_comp/#Abstract
 ####Article on detecting blocks of text 
 http://answers.opencv.org/question/27411/use-opencv-to-detect-text-blocks-send-to-tesseract/
 http://stackoverflow.com/questions/21442986/use-opencv-to-detect-text-blocks-to-send-to-tesseract-ios
+
+####Answer to question on how to split page into blocks of text
+http://stackoverflow.com/questions/27298065/parallelise-ocr-by-sending-blocks-paragraphs-of-text/27298938#27298938
