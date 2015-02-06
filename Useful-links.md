@@ -101,3 +101,6 @@ http://stackoverflow.com/questions/21442986/use-opencv-to-detect-text-blocks-to-
 
 ####Answer to question on how to split page into blocks of text
 http://stackoverflow.com/questions/27298065/parallelise-ocr-by-sending-blocks-paragraphs-of-text/27298938#27298938
+
+####What Tesseract internally to improve the quality of recognition
+https://code.google.com/p/tesseract-ocr/wiki/ImproveQuality
