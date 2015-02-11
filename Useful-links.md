@@ -104,3 +104,6 @@ http://stackoverflow.com/questions/27298065/parallelise-ocr-by-sending-blocks-pa
 
 ####What Tesseract internally to improve the quality of recognition
 https://code.google.com/p/tesseract-ocr/wiki/ImproveQuality
+
+####Detailed explanation of what happens when a C++ program is built
+http://stackoverflow.com/questions/6264249/how-does-the-compilation-linking-process-work
