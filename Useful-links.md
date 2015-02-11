@@ -107,3 +107,6 @@ https://code.google.com/p/tesseract-ocr/wiki/ImproveQuality
 
 ####Detailed explanation of what happens when a C++ program is built
 http://stackoverflow.com/questions/6264249/how-does-the-compilation-linking-process-work
+
+####Steps to fix linking error while compiling OpenCL on Xcode
+http://stackoverflow.com/questions/7663853/why-are-my-opencl-builds-failing-on-os-x
