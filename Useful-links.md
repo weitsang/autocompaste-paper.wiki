@@ -110,3 +110,6 @@ http://stackoverflow.com/questions/6264249/how-does-the-compilation-linking-proc
 
 ####Steps to fix linking error while compiling OpenCL on Xcode
 http://stackoverflow.com/questions/7663853/why-are-my-opencl-builds-failing-on-os-x
+
+####Reference article used in Tesseract source for Otsu's Thresholding 
+http://www.ctie.monash.edu.au/hargrave/Cornall_Terry_328.pdf
