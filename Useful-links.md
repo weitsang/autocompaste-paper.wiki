@@ -113,3 +113,7 @@ http://stackoverflow.com/questions/7663853/why-are-my-opencl-builds-failing-on-o
 
 ####Reference article used in Tesseract source for Otsu's Thresholding 
 http://www.ctie.monash.edu.au/hargrave/Cornall_Terry_328.pdf
+
+
+####OpenMP Brief
+http://openmp.org/mp-documents/omp-hands-on-SC08.pdf
