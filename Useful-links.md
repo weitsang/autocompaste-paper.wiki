@@ -119,3 +119,6 @@ http://openmp.org/mp-documents/omp-hands-on-SC08.pdf
 
 ###How Tesseract uses OpenCL
 http://stackoverflow.com/questions/28856666/how-does-tesseract-use-opencl
+
+###Building Tesseract with OpenCL enabled
+http://supervakuum.pranays.com/2014/10/installation-instructions-for-tesseract.html
